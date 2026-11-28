@@ -21,7 +21,7 @@ def init():
     c = db()
     c.executescript("""
     CREATE TABLE IF NOT EXISTS customers(id INTEGER PRIMARY KEY, name TEXT UNIQUE, phone TEXT, balance REAL DEFAULT 0);
-    CREATE TABLE IF git remote add originNOT EXISTS products(id INTEGER PRIMARY KEY, name TEXT UNIQUE, unit TEXT, qty REAL, price REAL, min_stock REAL);
+    CREATE TABLE IF NOT EXISTS products(id INTEGER PRIMARY KEY, name TEXT UNIQUE, unit TEXT, qty REAL, price REAL, min_stock REAL);
     CREATE TABLE IF NOT EXISTS transactions(id INTEGER PRIMARY KEY, customer TEXT, type TEXT, product TEXT, qty REAL, amount REAL, voice_text TEXT, created_at TEXT);
     CREATE TABLE IF NOT EXISTS messages(id INTEGER PRIMARY KEY, customer TEXT, body TEXT, status TEXT, created_at TEXT);
     CREATE TABLE IF NOT EXISTS voice_logs(id INTEGER PRIMARY KEY, text TEXT, parsed TEXT, created_at TEXT);
