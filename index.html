@@ -224,6 +224,7 @@ $("mic").onclick=()=>{
   r.onerror=()=>showReply({s:"error",m:"Mic error or permission denied. Please type instead."});
   r.onresult=e=>run(e.results[0][0].transcript);
   r.start();
+  
 };
 render();
 </script>
